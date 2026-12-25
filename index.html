@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>CampusConnect</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="themeToggle" onclick="toggleTheme()">
+    🌙 Dark Mode
+</button>
+        </nav>
+    </header>
+
+
+        
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">WELCOME TO CAMPUSCONNECT</span>
+
+        <h1>Make Your Campus Life More Exciting!</h1>
+
+        <p>
+            Discover amazing university events, explore new opportunities,
+            connect with students and create unforgettable memories.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#events">Explore Events</a>
+            <a href="#about" class="secondary-btn">Learn More</a>
+        </div>
+    </div>
+</section>
+
+
+    
+
+    
+<section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="event-search">
+    <input
+        type="text"
+        id="eventSearch"
+        placeholder="Search for an event..."
+    >
+</div>
+<div class="event-filters">
+    <button onclick="filterEvents('all')">All Events</button>
+    <button onclick="filterEvents('technology')">Technology</button>
+    <button onclick="filterEvents('sports')">Sports</button>
+    <button onclick="filterEvents('cultural')">Cultural</button>
+</div>
+    <p>Explore exciting events happening at our university!</p>
+
+    <div class="event-container">
+
+        <div class="event-card">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800"
+alt="Technology Innovation Event" class="event-image">
+            <h3>Tech Innovation Expo</h3>
+            <p>Date: 10 January 2027</p>
+            <p class="event-countdown" data-date="2027-01-10T09:00:00">
+    Loading countdown...
+</p>
+            <p>Venue: University Auditorium</p>
+            <a href="#register">Register Now</a>
+            <button onclick="showEventDetails('Tech Innovation Expo')">
+    View Details
+</button>
+        </div>
+
+        <div class="event-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+alt="Programming Competition" class="event-image">
+            <h3>Programming Competition</h3>
+            <p>Date: 15 January 2027</p>
+            <p class="event-countdown" data-date="2027-01-15T09:00:00">
+    Loading countdown...
+</p>
+            <p>Venue: Computer Lab</p>
+            <a href="#register">Register Now</a>
+            <button onclick="showEventDetails('Programming Competition')">
+    View Details
+</button>
+        </div>
+
+        <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800"
+alt="Sports Gala" class="event-image">
+            <h3>Annual Sports Gala</h3>
+            <p>Date: 20 January 2027</p>
+            <p class="event-countdown" data-date="2027-01-20T09:00:00">
+    Loading countdown...
+</p>
+            <p>Venue: University Ground</p>
+            <a href="#register">Register Now</a>
+            <button onclick="showEventDetails('Annual Sports Gala')">
+    View Details
+</button>
+        </div>
+
+        <div class="event-card">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800"
+alt="Cultural Festival" class="event-image">
+            <h3>Cultural Fest</h3>
+            <p>Date: 25 January 2027</p>
+            <p class="event-countdown" data-date="2027-01-25T09:00:00">
+    Loading countdown...
+</p>
+            <p>Venue: Main Campus</p>
+            <a href="#register">Register Now</a>
+            <button onclick="showEventDetails('Cultural Fest')">
+    View Details
+</button>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="register">
+    <h2>Student Registration</h2>
+    <p>Register yourself for your favourite campus event.</p>
+
+    <form id="registrationForm">
+
+        <input type="text" id="studentName"
+        placeholder="Enter Your Full Name" required>
+
+        <input type="email" id="studentEmail"
+        placeholder="Enter Your Email" required>
+
+        <input type="text" id="studentId"
+        placeholder="Enter Student ID" required>
+
+        <select id="eventName" required>
+            <option value="">Select an Event</option>
+            <option>Tech Innovation Expo</option>
+            <option>Programming Competition</option>
+            <option>Annual Sports Gala</option>
+            <option>Cultural Fest</option>
+        </select>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+</section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Discover and register for exciting university events.</p>
+    </section>
+    <!-- Student Testimonials -->
+
+<section id="testimonials">
+    <h2>What Students Say</h2>
+    <p>Experiences from our campus community.</p>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+            <p>"CampusConnect makes it easy to discover university events!"</p>
+            <h3>Ali Ahmed</h3>
+            <span>University Student</span>
+        </div>
+
+        <div class="testimonial-card">
+            <p>"I love exploring different activities and competitions."</p>
+            <h3>Sara Khan</h3>
+            <span>University Student</span>
+        </div>
+
+        <div class="testimonial-card">
+            <p>"A simple and helpful platform for campus activities."</p>
+            <h3>Usman Ali</h3>
+            <span>University Student</span>
+        </div>
+
+    </div>
+</section>
+<!-- Frequently Asked Questions -->
+
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <p>Find answers to common questions.</p>
+
+    <div class="faq-container">
+
+        <details>
+            <summary>How can I register for an event?</summary>
+            <p>Go to the registration section, fill in your details and submit the form.</p>
+        </details>
+
+        <details>
+            <summary>Are campus events free?</summary>
+            <p>Event participation details will be shared by the university organizers.</p>
+        </details>
+
+        <details>
+            <summary>Where can I find event dates?</summary>
+            <p>You can find event dates and venues in the Upcoming Events section.</p>
+        </details>
+
+        <details>
+            <summary>Can I participate in multiple events?</summary>
+            <p>Yes, you can register for different events using the registration form.</p>
+        </details>
+
+    </div>
+</section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: campusconnect@example.com</p>
+    </section>
+    <button id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑ Back to Top
+</button>
+
+    <footer>
+        <p>© 2026 CampusConnect</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
