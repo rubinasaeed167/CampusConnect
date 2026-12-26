@@ -783,3 +783,339 @@ body.dark-mode .faq-container details {
 body.dark-mode .faq-container details p {
     color: #ddd6fe;
 }
+
+/* LIGHT CREAM + SAGE GREEN THEME */
+
+body {
+    background: #FFFEF8;
+    color: #354638;
+}
+
+header, footer {
+    background: #526B57;
+}
+
+nav h2,
+nav ul li a {
+    color: #FFFFFF;
+}
+
+nav ul li a:hover {
+    color: #DCE5D5;
+}
+
+.hero {
+    background: linear-gradient(120deg, #526B57, #82977D);
+    color: #FFFFFF;
+}
+
+.hero-buttons a {
+    background: #FFFEF8;
+    color: #526B57;
+}
+
+.hero-buttons .secondary-btn {
+    background: transparent;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+#events, #about, #contact {
+    background: #FFFEF8;
+}
+
+#events h2, #about h2,
+#contact h2, #register h2 {
+    color: #526B57;
+}
+
+.event-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE5D5;
+    box-shadow: 0 8px 25px rgba(82,107,87,0.12);
+}
+
+.event-card h3 {
+    color: #526B57;
+}
+
+.event-card a,
+#registrationForm button {
+    background: #526B57;
+    color: #FFFFFF;
+}
+
+.event-card a:hover,
+#registrationForm button:hover {
+    background: #354638;
+}
+
+#register {
+    background: #F2F5ED;
+}
+
+#registrationForm {
+    background: #FFFFFF;
+    border-color: #DCE5D5;
+}
+/* FINAL MOCHA + CREAM THEME */
+
+:root {
+    --mocha: #765438;
+    --dark-mocha: #543B2A;
+    --light-mocha: #A47752;
+    --soft-beige: #DCC5A8;
+    --cream: #FBF5EA;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-mocha);
+}
+
+header, footer {
+    background: var(--dark-mocha);
+}
+
+nav h2,
+nav ul li a {
+    color: white;
+}
+
+nav ul li a:hover {
+    color: var(--soft-beige);
+}
+
+.hero, #home {
+    background: linear-gradient(
+        120deg,
+        var(--dark-mocha),
+        var(--light-mocha)
+    );
+    color: white;
+}
+
+.hero-tag {
+    background: rgba(255,255,255,0.15);
+}
+
+.hero-buttons a,
+#home a {
+    background: var(--cream);
+    color: var(--dark-mocha);
+}
+
+.hero-buttons .secondary-btn {
+    background: transparent;
+    color: white;
+    border-color: white;
+}
+
+#events, #about, #contact {
+    background: var(--cream);
+}
+
+#events h2,
+#about h2,
+#contact h2,
+#register h2 {
+    color: var(--mocha);
+}
+
+.event-card {
+    background: white;
+    border: 1px solid var(--soft-beige);
+    box-shadow: 0 8px 25px rgba(84,59,42,0.12);
+}
+
+.event-card h3 {
+    color: var(--mocha);
+}
+
+.event-card a,
+#registrationForm button {
+    background: var(--mocha);
+    color: white;
+}
+
+.event-card a:hover,
+#registrationForm button:hover {
+    background: var(--dark-mocha);
+}
+
+#register {
+    background: #F2E8D9;
+}
+
+#registrationForm,
+.contact-info {
+    background: white;
+    border: 1px solid var(--soft-beige);
+}
+
+#registrationForm input:focus,
+#registrationForm select:focus {
+    outline: 2px solid var(--light-mocha);
+    border-color: var(--mocha);
+}
+
+#eventSearch {
+    background: white;
+    border-color: var(--soft-beige);
+}
+
+#eventSearch:focus {
+    border-color: var(--mocha);
+}
+
+.event-filters button {
+    background: #F2E8D9;
+    color: var(--dark-mocha);
+    border-color: var(--soft-beige);
+}
+
+.event-filters button:hover {
+    background: var(--mocha);
+    color: white;
+}
+
+footer {
+    color: white;
+}
+/* FIX REMAINING PURPLE SECTIONS */
+
+#register,
+#testimonials,
+.testimonials,
+#reviews,
+.student-feedback {
+    background: #F2E8D9 !important;
+}
+
+#register h2,
+#testimonials h2,
+.testimonials h2,
+#reviews h2,
+.student-feedback h2 {
+    color: #765438 !important;
+}
+
+.testimonial-card,
+.review-card,
+.student-card {
+    background: #FFFFFF !important;
+    border: 1px solid #DCC5A8 !important;
+    color: #543B2A !important;
+}
+
+.testimonial-card h3,
+.review-card h3,
+.student-card h3 {
+    color: #765438 !important;
+}/* FAQ AND TIMER MOCHA THEME */
+
+#faq,
+.faq,
+#timer,
+.timer,
+.countdown {
+    background: #F2E8D9 !important;
+    color: #543B2A !important;
+}
+
+#faq h2,
+.faq h2,
+#timer h2,
+.timer h2,
+.countdown h2 {
+    color: #765438 !important;
+}
+
+#faq .faq-item,
+.faq .faq-item,
+#faq details,
+.faq details,
+#timer .timer-box,
+.timer .timer-box,
+.countdown .timer-box {
+    background: #FFFFFF !important;
+    border: 1px solid #DCC5A8 !important;
+    color: #543B2A !important;
+}
+
+#faq button,
+.faq button,
+#timer button,
+.timer button {
+    background: #765438 !important;
+    color: white !important;
+}
+/* FIX FAQ QUESTIONS, TIMER & BACK TO TOP */
+
+.faq-item,
+.faq-question,
+.faq-question button,
+.accordion,
+.accordion-button,
+details summary {
+    background: #FFFFFF !important;
+    color: #765438 !important;
+    border-color: #DCC5A8 !important;
+}
+
+.faq-item button,
+.faq-question,
+.accordion-button {
+    background-color: #FFFFFF !important;
+    color: #765438 !important;
+}
+
+.timer,
+#timer,
+.countdown,
+#countdown {
+    background: #F2E8D9 !important;
+    color: #543B2A !important;
+}
+
+.back-to-top,
+#back-to-top,
+#backToTop,
+.back-to-top button {
+    background: #765438 !important;
+    color: #FFFFFF !important;
+}
+
+.faq-item button:hover,
+.faq-question:hover,
+.accordion-button:hover {
+    background: #F2E8D9 !important;
+    color: #543B2A !important;
+}
+/* TIMER COLOR FIX */
+
+#timer,
+.timer,
+.countdown,
+.event-countdown,
+.timer-section,
+#countdown {
+    background: #F2E8D9 !important;
+    background-color: #F2E8D9 !important;
+    color: #543B2A !important;
+}
+
+#timer *,
+.timer *,
+.countdown *,
+.event-countdown *,
+.timer-section *,
+#countdown * {
+    color: #765438 !important;
+}
+
+#timer h2,
+.timer h2,
+.countdown h2 {
+    color: #543B2A !important;
+}
